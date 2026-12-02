@@ -26,6 +26,7 @@ Status values: Not started · Sent for review · Changes requested · Approved.
 
 Changes to shared parts after a page is approved are listed here with the date.
 
+- 2026-12-02: thick coloured stripes removed (EN and 中文): Home cards 01–03 (blue top line), Rental Trials lead sentence and featured testimonial (blue/green left bar), About OSA "Does CPAP cure OSA?" box (blue left bar). The light-blue backgrounds stay. Headings now wrap into even lines instead of leaving one word or character alone.
 - 2026-12-02: Home (EN and 中文): "Brands we carry" heading made darker grey to meet the contrast minimum; map corners match the Contact page (12px to 14px).
 - 2026-11-19: Chinese (Traditional) version added under `zh/`, built from the approved translation file. "EN | 中文" in the header now links to the same page in the other language and shows on phones too.
 - 2026-11-19: FAQ red warning now starts "DO NOT" (was "Don't").

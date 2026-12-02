@@ -26,6 +26,10 @@ export default {
         'green-ink': '#33691e',
         'warn-bg': '#fdf1dc',
         'warn-ink': '#7a4a00',
+        // FAQ pressure warning and required-field marks
+        'alert-red': '#b42318',
+        'alert-wash': '#fef3f2',
+        'alert-ink': '#912018',
       },
       fontFamily: {
         heading: ['"Plus Jakarta Sans Variable"', '"PingFang TC"', '"Microsoft JhengHei"', '"Noto Sans TC"', 'system-ui', 'sans-serif'],

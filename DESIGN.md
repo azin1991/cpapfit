@@ -164,13 +164,13 @@ A calm clinical palette: navy and blue on warm paper, with the logo's green as a
 
 ### Primary
 - **Harbour Navy** (harbour-navy): all headings, the top information bar, and the dark closing call-to-action bands.
-- **Clinic Blue** (clinic-blue): primary buttons, links, step numbers, list markers, focus ring and accent stripes.
+- **Clinic Blue** (clinic-blue): primary buttons, links, step numbers, list markers and focus ring.
 - **Clinic Blue Deep** (clinic-blue-deep): hover state of primary buttons.
 - **Mist** (mist): light blue tint for callout backgrounds, chips and hover fills on secondary buttons and phone tiles.
 - **Sky Tint** (sky-tint): text on the navy top bar.
 
 ### Secondary
-- **Logo Green** (logo-green): quote marks, the FAQ toggle bars, the ADP chip border and the featured-quote stripe. Small accents only.
+- **Logo Green** (logo-green): quote marks, the FAQ toggle bars, the ADP chip border. Small accents only.
 - **Fern Ink** (fern-ink): text on green-tinted chips, and the green words in the About OSA banner.
 - **Logo Blue** (logo-blue): appears only inside the logo, favicon and illustrations. Not a UI colour.
 
@@ -273,7 +273,7 @@ White card per question. Three green bars animate into an X when the answer open
 White card with a large green opening quote mark, the quote in body text and the name in navy below. Long quotes show four lines with a "Read more" link.
 
 ### Callouts
-- **Lead / note:** Mist background with a 4px Clinic Blue left stripe.
+- **Lead / note:** Mist background, 14px corners, no stripe.
 - **Safety warning:** Alert Wash background, 2px Alert Red border, a filled warning triangle and bold Alert Ink text.
 
 ## Do's and Don'ts

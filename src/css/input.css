@@ -20,7 +20,7 @@
 @layer base {
   html { scroll-behavior: smooth; scroll-padding-top: 7.5rem; }
   body { @apply bg-surface font-body text-body-md text-on-surface antialiased; }
-  h1, h2, h3, h4 { @apply font-heading text-primary; }
+  h1, h2, h3, h4 { @apply font-heading text-primary; text-wrap: balance; }
   a { @apply underline-offset-2; }
   :focus-visible { outline: 3px solid #0b588b; outline-offset: 2px; border-radius: 4px; }
 }
