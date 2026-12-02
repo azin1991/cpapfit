@@ -231,7 +231,7 @@ Soft and quiet. Depth comes from white cards on a warm page plus a very faint bl
 
 ## Shapes
 
-Gently rounded throughout: 14px corners on cards, images and callouts; 8px on buttons, fields and phone tiles; fully round chips, step numbers and the FAQ toggle area. Borders are thin (1px) and low-contrast. A 4px left stripe in Clinic Blue (or Logo Green for the featured testimonial) marks a callout.
+Gently rounded throughout: 14px corners on cards, images and callouts; 8px on buttons, fields and phone tiles; fully round chips, step numbers and the FAQ toggle area. Borders are thin (1px) and low-contrast. Callouts are marked by a Mist background, not a stripe.
 
 ## Components
 
