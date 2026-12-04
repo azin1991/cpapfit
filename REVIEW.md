@@ -8,12 +8,12 @@ On the preview, add `#review` to a page address to outline the flagged text belo
 | 1 | Home | `index.html` | Approved (2026-11-02) | v1 |
 | 2 | Rental Trials + Testimonials | `trial.html` | Approved (2026-11-18) | v1 |
 | 3 | About OSA | `osa.html` | Approved (2026-11-18) | v2 |
-| 4 | Already Using CPAP? | `already_using.html` | Sent for review | v1 |
+| 4 | Already Using CPAP? | `already_using.html` | Approved (2026-12-04) | v1 |
 | 5 | FAQ | `faq.html` | Approved (2026-11-18) | v1 |
-| 6 | Contact | `contact.html` | Sent for review | v1 |
-| 7 | Privacy | `privacy.html` | Sent for review | v1 |
-| 8 | Page not found | `404.html` | Sent for review | v1 |
-| 9 | Chinese version (all 8 pages) | `zh/*.html` | Sent for review | v1 |
+| 6 | Contact | `contact.html` | Approved (2026-12-04) | v1 |
+| 7 | Privacy | `privacy.html` | Approved (2026-12-04) | v1 |
+| 8 | Page not found | `404.html` | Approved (2026-12-04) | v1 |
+| 9 | Chinese version (all 8 pages) | `zh/*.html` | Approved (2026-12-04) | v1 |
 
 Status values: Not started · Sent for review · Changes requested · Approved.
 

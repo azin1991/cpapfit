@@ -1,0 +1,50 @@
+# cpapfit.ca server settings (Apache on Webnames/Plesk).
+# Replaces the old file, whose "AddHandler x-httpd-php5 .html .htm" ran every page as PHP.
+# https and www → cpapfit.ca are set in Plesk (Hosting Settings), not here, to avoid redirect loops behind nginx.
+
+Options -Indexes
+AddDefaultCharset UTF-8
+
+# Not-found pages (Chinese addresses get the Chinese one)
+ErrorDocument 404 /404.html
+<If "%{REQUEST_URI} =~ m#^/zh/#">
+  ErrorDocument 404 /zh/404.html
+</If>
+
+# Old addresses → new pages
+RewriteEngine On
+RewriteRule ^freetrial\.html$ /trial.html [R=301,L]
+RewriteRule ^services\.html$ /#services [R=301,L,NE]
+RewriteRule ^(index_old|test)\.html$ / [R=301,L]
+RewriteRule ^zh_backup20220112/?$ /zh/ [R=301,L]
+RewriteRule ^zh_backup20220112/freetrial\.html$ /zh/trial.html [R=301,L]
+RewriteRule ^zh_backup20220112/services\.html$ /zh/#services [R=301,L,NE]
+RewriteRule ^zh_backup20220112/(index|osa|already_using|faq|contact)\.html$ /zh/$1.html [R=301,L]
+
+# The contact form handler is the only PHP that may run.
+<FilesMatch "\.php$">
+  Require all denied
+</FilesMatch>
+<Files "contact-submit.php">
+  Require all granted
+</Files>
+
+# Caching: CSS and JS addresses carry a version (?v=), so they can be kept long.
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresDefault "access plus 0 seconds"
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+  ExpiresByType text/javascript "access plus 1 year"
+  ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType image/webp "access plus 1 month"
+  ExpiresByType image/png "access plus 1 month"
+  ExpiresByType image/jpeg "access plus 1 month"
+  ExpiresByType image/x-icon "access plus 1 month"
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
